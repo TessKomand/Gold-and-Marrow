@@ -7,10 +7,20 @@ Items: {
 			Made for those who seek wealth in battle
 			'''
 	}
+	BlackIronScrap: {
+	DisplayName: Black Iron Scrap
+	
+	
+	}
 }
 
-Enemy.InfectCons.DisplayName: Infected Construct
+Enemy: {
 
+      InfectCons:{
+	  DisplayName: Infected Construct
+}
+
+}
 Buffs: {
 	CorrosionDebuff: {
 		DisplayName: CorrosionD
@@ -18,4 +28,4 @@ Buffs: {
 	}
 }
 
-NPCs.InfectCons.DisplayName: Infect Cons
+NPCs.InfectCons.DisplayName: Infected Construct
