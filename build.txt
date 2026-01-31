@@ -1,0 +1,4 @@
+name = Tesssmod
+displayName = Tess&#39;s mod
+author = TessKomand
+version = 0.1

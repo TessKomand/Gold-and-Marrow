@@ -1,0 +1,26 @@
+Items: {
+	Sarasword: {
+		DisplayName: Eye of Greed
+		Tooltip:
+			'''
+			Sword made in symbol of her fifth eye
+			Made for those who seek wealth in battle
+			'''
+	}
+}
+
+Enemy: {
+    InfectCons: {
+	 DisplayName: Infected Construct
+	
+	
+	}
+}
+
+Buffs: {
+     CorrosionDebuff: {
+	 DisplayName: CorrosionD
+	 Description: Your armor is buring into your skin
+	 }
+
+}	
