@@ -7,20 +7,20 @@ Items: {
 			Made for those who seek wealth in battle
 			'''
 	}
+
 	BlackIronScrap: {
-	DisplayName: Black Iron Scrap
-	
-	
+		DisplayName: Black Iron Scrap
+		Tooltip: ""
+	}
+
+	BlackArrow: {
+		DisplayName: Black Arrow
+		Tooltip: ""
 	}
 }
 
-Enemy: {
+Enemy.InfectCons.DisplayName: Infected Construct
 
-      InfectCons:{
-	  DisplayName: Infected Construct
-}
-
-}
 Buffs: {
 	CorrosionDebuff: {
 		DisplayName: CorrosionD
@@ -29,3 +29,4 @@ Buffs: {
 }
 
 NPCs.InfectCons.DisplayName: Infected Construct
+Projectiles.BlackArrowProjectile.DisplayName: Black Arrow Projectile
