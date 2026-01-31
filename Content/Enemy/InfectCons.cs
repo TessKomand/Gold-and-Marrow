@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ModLoader.Utilities;
-using.Tesssmod.Content.Buffs;
+using Tesssmod.Content.Buffs;
 
 
 namespace Tesssmod.Content.Enemy {
@@ -25,7 +25,7 @@ namespace Tesssmod.Content.Enemy {
             NPC.height = 40;
 
             // base stats
-            NPC.damage = 40;
+            NPC.damage = 30;
             NPC.defense = 15;
             NPC.lifeMax = 200;
 

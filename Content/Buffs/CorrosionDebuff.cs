@@ -1,8 +1,8 @@
-﻿
+﻿using System;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
-
+using Terraria.DataStructures;
 
 namespace Tesssmod.Content.Buffs {
 	public class CorrosionDebuff : ModBuff {
@@ -12,7 +12,7 @@ namespace Tesssmod.Content.Buffs {
 
 
 
-			Main.Debuff[Type] = true; // It's a debuff
+			Main.debuff[Type] = true; // It's a debuff
 			Main.pvpBuff[Type] = true; // Can be applied in PvP
 			Main.buffNoSave[Type] = true; // It won't save when exiting the world
 			Main.buffNoTimeDisplay[Type] = false; // Show the buff time remaining
@@ -22,8 +22,7 @@ namespace Tesssmod.Content.Buffs {
 		public override void Update(Player player, ref int buffIndex) {
 
 			if (player.buffTime[buffIndex] % 45 == 0) {
-                int dmg = Math.Min(player.statDefense / 6, 20);
-                player.Hurt(PlayerDeathReason.ByCustomReason($"{player.name} was corroded away."), dmg, 0, false)
+				player.Hurt(PlayerDeathReason.ByCustomReason(player.name + " was corroded away."), 4, 0, false);
 			}
 
 			if (player.buffTime[buffIndex] == 1) {
@@ -32,7 +31,8 @@ namespace Tesssmod.Content.Buffs {
 			}
 		}
 
-        public override bool RightClick(int buffIndex) {
-			return false;	
-        }
+		public override bool RightClick(int buffIndex) {
+			return false;
+		}
+	}
 }

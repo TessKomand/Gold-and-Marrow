@@ -9,18 +9,13 @@ Items: {
 	}
 }
 
-Enemy: {
-    InfectCons: {
-	 DisplayName: Infected Construct
-	
-	
+Enemy.InfectCons.DisplayName: Infected Construct
+
+Buffs: {
+	CorrosionDebuff: {
+		DisplayName: CorrosionD
+		Description: Your armor is buring into your skin
 	}
 }
 
-Buffs: {
-     CorrosionDebuff: {
-	 DisplayName: CorrosionD
-	 Description: Your armor is buring into your skin
-	 }
-
-}	
+NPCs.InfectCons.DisplayName: Infect Cons
