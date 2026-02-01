@@ -2,6 +2,7 @@
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
+using Tesssmod.Content.Buffs;
 
 namespace Tesssmod.Content.Items {
 
@@ -45,7 +46,7 @@ namespace Tesssmod.Content.Items {
         // Apply  debuff on hit
         public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int damagedone) {
 
-            target.AddBuff(BuffID.Frostburn, 300); // Apply Frostburn debuff for 5 seconds (300 ticks)
+            target.AddBuff(ModContent.BuffType<CorrosionDebuffNPC>(), 300); // Apply Frostburn debuff for 5 seconds (300 ticks)
 
             if (hit.Crit) {
                 target.AddBuff(BuffID.Midas, 120); // Apply Midas debuff for 2 seconds (120 ticks)

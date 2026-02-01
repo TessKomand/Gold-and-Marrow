@@ -24,8 +24,8 @@ namespace Tesssmod.Content.Buffs {
 			if (player.buffTime[buffIndex] % 45 == 0) {
 				player.Hurt(PlayerDeathReason.ByCustomReason(player.name + " was corroded away."), 4, 0, false);
 			}
-
-			if (player.buffTime[buffIndex] == 1) {
+            int dust = Dust.NewDust(npc.position, npc.width, npc.height, DustID.RedMoss, npc.velocity.X * 0.2f, npc.velocity.Y * 0.2f, 100, default, 1.5f);
+            if (player.buffTime[buffIndex] == 1) {
 
 				player.AddBuff(BuffID.BrokenArmor, 300); // Apply Weak debuff for 5 seconds (300 ticks)
 			}

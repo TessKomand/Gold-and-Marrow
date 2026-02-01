@@ -23,8 +23,13 @@ Enemy.InfectCons.DisplayName: Infected Construct
 
 Buffs: {
 	CorrosionDebuff: {
-		DisplayName: CorrosionD
+		DisplayName: Corrosion
 		Description: Your armor is buring into your skin
+	}
+
+	CorrosionDebuffNPC: {
+		DisplayName: CorrosionD
+		Description: Mods.Tesssmod.Buffs.CorrosionDebuffNPC.Description
 	}
 }
 
